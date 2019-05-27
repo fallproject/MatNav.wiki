@@ -20,4 +20,4 @@
 	</div>
 </nav>
 ```
-Also Include Material Icons  `<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
+This example includes Material Icons - add the stylesheet for the example `<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">`
